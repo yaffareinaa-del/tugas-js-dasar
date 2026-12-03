@@ -1,0 +1,350 @@
+<!--//nomer 3
+<html>
+    <body>
+        <script>
+            const x = parseInt(prompt("masukkan nilai x: "));
+            const y = parseInt(prompt("masukkan nilai y: "));
+            if (x > y ) {
+                alert("x lebih besar dari y");
+            } else if (x < y) {
+                alert("x lebih kecil dari y");
+            } else {
+                alert("x sama dengan y");
+            }
+        </script>
+    </body>
+</html -->
+
+<!-- //nomer 4
+<html>
+    <body>
+        <script>
+            const a = parseInt(prompt("masukkan nilai a: "));
+            const b = parseInt(prompt("masukkan nilai b: "));
+            if (a % b == 0) {
+                alert("a adalah kelipatan dari b");
+            } else {
+                alert("a bukan kelipatan dari b");
+            }
+        </script>
+    </body> -->
+
+<!-- // nomer 5
+<html>
+    <body>
+        <script>
+            const hari = parseInt(prompt("masukkan nilai: "));
+            if (hari == 1) {
+                alert("minggu");
+            } else if (hari == 2) {
+                alert("senin");
+            } else if (hari == 3) {
+                alert("selasa");
+            } else if (hari == 4) {
+                alert("rabu");
+            } else if (hari == 5) {
+                alert("kamis");
+            } else if (hari == 6) {
+                alert("jumat");
+            } else if (hari == 7) {
+                alert("sabtu");
+            } else {    
+                alert("masukkan angka antara 1-7");
+            }
+        </script>
+    </body>
+    </html> -->
+
+<!-- // Nomor 1 B 
+<html>
+<body>
+<script>
+let x = parseInt(prompt("Masukkan bilangan x:"));
+let y = parseInt(prompt("Masukkan bilangan y:"));
+
+if(x > y){
+    alert("Bilangan terbesar adalah " + x);
+} else if(y > x){
+    alert("Bilangan terbesar adalah " + y);
+} else {
+    alert("Kedua bilangan sama besar");
+}
+</script>
+
+</body>
+</html> -->
+
+<!-- // Nomor 2 B
+<html>
+<body>
+<script>
+let a = parseFloat(prompt("Masukkan a:"));
+let b = parseFloat(prompt("Masukkan b:"));
+let c = parseFloat(prompt("Masukkan c:"));
+
+let D = b*b - 4*a*c;
+
+if(D > 0){
+    alert("Akar real berbeda");
+} else if(D == 0){
+    alert("Akar real sama");
+} else {
+    alert("Akar imaginer");
+}
+</script>
+
+</body>
+</html> -->
+
+<!-- // Nomor 3 B
+<html>
+<body>
+<script>
+let uts = parseFloat(prompt("Masukkan nilai UTS:"));
+let uas = parseFloat(prompt("Masukkan nilai UAS:"));
+let tugas = parseFloat(prompt("Masukkan nilai Tugas:"));
+
+let NA = (uts * 0.35) + (uas * 0.45) + (tugas * 0.20);
+
+if(NA >= 80){
+    alert("Nilai Akhir: " + NA + "\nIndeks: A");
+} else if(NA >= 70){
+    alert("Nilai Akhir: " + NA + "\nIndeks: B");
+} else if(NA >= 50){
+    alert("Nilai Akhir: " + NA + "\nIndeks: C");
+} else if(NA >= 40){
+    alert("Nilai Akhir: " + NA + "\nIndeks: D");
+} else {
+    alert("Nilai Akhir: " + NA + "\nIndeks: E");
+}
+</script>
+
+</body>
+</html> -->
+
+<!-- // Nomor 4
+<html>
+<body>
+<script>
+let x = parseInt(prompt("Masukkan bilangan x:"));
+let y = parseInt(prompt("Masukkan bilangan y:"));
+let z = parseInt(prompt("Masukkan bilangan z:"));
+
+if(x > y && x > z){
+    alert("Bilangan terbesar adalah " + x);
+} else if(y > x && y > z){
+    alert("Bilangan terbesar adalah " + y);
+} else {
+    alert("Bilangan terbesar adalah " + z);
+}
+</script>
+
+</body>
+</html> -->
+
+<!-- // Nomor 5 B
+<html>
+<body>
+<script>
+let x = parseFloat(prompt("Masukkan nilai x:"));
+let y = parseFloat(prompt("Masukkan nilai y:"));
+
+if(x > 0 && y > 0){
+    alert("Kuadran I");
+} else if(x < 0 && y > 0){
+    alert("Kuadran II");
+} else if(x < 0 && y < 0){
+    alert("Kuadran III");
+} else if(x > 0 && y < 0){
+    alert("Kuadran IV");
+} else {
+    alert("Titik berada di sumbu koordinat");
+}
+</script>
+
+</body>
+</html> -->
+
+<!-- // Nomor 6 B
+<html>
+<body>
+<script>
+let tanggal = parseInt(prompt("Masukkan tanggal:"));
+let bulan = parseInt(prompt("Masukkan bulan:"));
+
+// Jumlah hari sebelum bulan dimulai
+let hari = [0, 31, 59, 90, 120, 151, 181, 212, 243, 273, 304, 334];
+
+// Jumlah hari setiap bulan
+let jumlah = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+
+if(bulan >= 1 && bulan <= 12 && tanggal >= 1 && tanggal <= jumlah[bulan-1]){
+    alert("Hari ke-" + (hari[bulan-1] + tanggal));
+} else {
+    alert("Tanggal atau bulan tidak valid");
+}
+</script>
+
+</body>
+</html> -->
+
+<!-- // Nomor 1 C
+<html>
+<body>
+<script>
+let masuk = parseInt(prompt("Masukkan jam masuk:"));
+let keluar = parseInt(prompt("Masukkan jam keluar:"));
+
+let lama;
+
+if(keluar >= masuk){
+    lama = keluar - masuk;
+} else {
+    lama = (12 - masuk) + keluar;
+}
+
+alert("Lama bekerja " + lama + " jam");
+</script>
+</body>
+</html> -->
+
+<!-- // Nomor 2 C
+<html>
+<body>
+<script>
+let masuk = parseInt(prompt("Masukkan jam masuk:"));
+let keluar = parseInt(prompt("Masukkan jam keluar:"));
+
+let lama;
+
+if(keluar >= masuk){
+    lama = keluar - masuk;
+} else {
+    lama = (12 - masuk) + keluar;
+}
+
+let biaya;
+
+if(lama <= 2){
+    biaya = 1500;
+} else {
+    biaya = 1500 + (lama - 2) * 1000;
+}
+
+alert("Lama parkir: " + lama + " jam\nBiaya parkir: Rp" + biaya);
+</script>
+</body>
+</html> -->
+
+<!-- // Nomor 3 C
+<html>
+<body>
+<script>
+let jam1 = parseInt(prompt("Masukkan jam mulai:"));
+let menit1 = parseInt(prompt("Masukkan menit mulai:"));
+let jam2 = parseInt(prompt("Masukkan jam selesai:"));
+let menit2 = parseInt(prompt("Masukkan menit selesai:"));
+
+let mulai = jam1 * 60 + menit1;
+let selesai = jam2 * 60 + menit2;
+
+if(selesai < mulai){
+    selesai = selesai + 12 * 60;
+}
+
+let lama = selesai - mulai;
+let jam = Math.floor(lama / 60);
+let menit = lama % 60;
+
+alert("Lama: " + lama + " menit\n" + jam + " jam " + menit + " menit");
+</script>
+</body>
+</html> -->
+
+<!-- // Nomor 4 C
+<html>
+<body>
+<script>
+let jam = parseInt(prompt("Masukkan jam:"));
+let menit = parseInt(prompt("Masukkan menit:"));
+
+if(menit == 59){
+    menit = 0;
+    jam++;
+} else {
+    menit++;
+}
+
+alert("Hasil: " + jam + ":" + String(menit).padStart(2, "0"));
+</script>
+</body>
+</html> -->
+
+<!-- // Nomor 5 C
+<html>
+<body>
+<script>
+let peserta = parseInt(prompt("Masukkan jumlah peserta:"));
+
+let mobil;
+
+if(peserta % 7 == 0){
+    mobil = peserta / 7;
+} else {
+    mobil = Math.floor(peserta / 7) + 1;
+}
+
+alert("Jumlah mobil yang diperlukan: " + mobil);
+</script>
+
+</body>
+</html> -->
+
+<!-- // Nomor 6 C
+<html>
+<body>
+<script>
+let n = parseInt(prompt("Masukkan jumlah hari:"));
+
+let hari = ["SENIN", "SELASA", "RABU", "KAMIS",
+            "JUMAT", "SABTU", "MINGGU"];
+
+let hasil = n % 7;
+
+alert("Nama hari: " + hari[hasil]);
+</script>
+
+</body>
+</html> -->
+
+<!-- // Nomor 7 C
+<html>
+<body>
+<script>
+let n = parseInt(prompt("Masukkan bilangan 1-99:"));
+
+let angka = ["", "SATU", "DUA", "TIGA", "EMPAT",
+" LIMA", "ENAM", "TUJUH", "DELAPAN", "SEMBILAN"];
+
+let hasil;
+
+if(n >= 1 && n <= 9){
+    hasil = angka[n];
+} else if(n == 10){
+    hasil = "SEPULUH";
+} else if(n == 11){
+    hasil = "SEBELAS";
+} else if(n < 20 && n > 11){
+    hasil = angka[n-10] + " BELAS";
+} else if(n >= 20 && n <= 99){
+    hasil = angka[Math.floor(n/10)] + " PULUH " + angka[n%10];
+} else {
+    hasil = "Bilangan tidak valid";
+}
+
+alert(hasil);
+</script>
+
+</body>
+</html> -->
+

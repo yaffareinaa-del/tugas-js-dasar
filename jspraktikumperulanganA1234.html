@@ -1,0 +1,552 @@
+<!-- // nomer 1 
+<html>
+    <body>
+        <script>
+            const n = parseInt(prompt("Masukkan nilai n: "));
+
+            for(let i = 1; i <= n; i++){
+                alert(i);
+            }
+        </script>
+    </body>
+</html> -->
+
+<!-- // nomer 2 
+<html>
+    <body>
+        <script>
+            const awal = parseInt(prompt("Masukkan batas awal: "));
+            const akhir = parseInt(prompt("Masukkan batas akhir: "));
+
+            for(let i = awal; i <= akhir; i++){
+                alert(i);
+            }
+        </script>
+    </body>
+</html> -->
+
+<!-- // nomer 3 
+<html>
+    <body>
+        <script>
+            const awal = parseInt(prompt("Masukkan batas awal: "));
+            const akhir = parseInt(prompt("Masukkan batas akhir: "));
+
+            for(let i = awal; i <= akhir; i++){
+                if(i % 2 != 0){
+                    alert(i);
+                }
+            }
+        </script>
+    </body>
+</html> -->
+
+<!-- // nomer 4 
+<html>
+    <body>
+        <script>
+            const awal = parseInt(prompt("Masukkan batas awal: "));
+            const akhir = parseInt(prompt("Masukkan batas akhir: "));
+
+            for(let i = awal; i <= akhir; i++){
+                if(i % 5 == 0){
+                    alert(i);
+                }
+            }
+        </script>
+    </body>
+</html> -->
+
+<!-- // Nomor 1 - Menghitung bilangan ganjil
+<html>
+<body>
+<script>
+let awal = parseInt(prompt("Masukkan angka awal:"));
+let akhir = parseInt(prompt("Masukkan angka akhir:"));
+let jumlah = 0;
+
+for(let i = awal; i <= akhir; i++){
+    if(i % 2 != 0){
+        jumlah++;
+    }
+}
+
+alert("Banyak bilangan ganjil = " + jumlah);
+</script>
+</body>
+</html> -->
+
+<!-- // Nomor 1 - Menghitung bilangan ganjil
+<html>
+<body>
+<script>
+let awal = parseInt(prompt("Masukkan angka awal:"));
+let akhir = parseInt(prompt("Masukkan angka akhir:"));
+let jumlah = 0;
+
+for(let i = awal; i <= akhir; i++){
+    if(i % 2 != 0){
+        jumlah++;
+    }
+}
+
+alert("Banyak bilangan ganjil = " + jumlah);
+</script>
+</body>
+</html> -->
+
+<!-- // Nomor 1 - Menghitung bilangan ganjil (do while)
+<html>
+<body>
+<script>
+let awal = parseInt(prompt("Masukkan angka awal:"));
+let akhir = parseInt(prompt("Masukkan angka akhir:"));
+let jumlah = 0;
+let i = awal;
+
+do{
+    if(i % 2 != 0){
+        jumlah++;
+    }
+    i++;
+}while(i <= akhir);
+
+alert("Banyak bilangan ganjil = " + jumlah);
+</script>
+</body>
+</html> -->
+
+<!-- // Nomor 2 - Jumlah deret bilangan ganjil
+<html>
+<body>
+<script>
+let awal = parseInt(prompt("Masukkan angka awal:"));
+let akhir = parseInt(prompt("Masukkan angka akhir:"));
+let jumlah = 0;
+
+for(let i = awal; i <= akhir; i++){
+    if(i % 2 != 0){
+        jumlah = jumlah + i;
+    }
+}
+
+alert("Jumlah bilangan ganjil = " + jumlah);
+</script>
+
+</body>
+</html> -->
+
+<!-- // Nomor 2 - Jumlah deret bilangan ganjil (while)
+<html>
+<body>
+<script>
+let awal = parseInt(prompt("Masukkan angka awal:"));
+let akhir = parseInt(prompt("Masukkan angka akhir:"));
+let jumlah = 0;
+let i = awal;
+
+while(i <= akhir){
+    if(i % 2 != 0){
+        jumlah = jumlah + i;
+    }
+    i++;
+}
+
+alert("Jumlah bilangan ganjil = " + jumlah);
+</script>
+</body>
+</html> -->
+
+<!-- // Nomor 2 - Jumlah bilangan ganjil (do while)
+<html>
+<body>
+<script>
+let awal = parseInt(prompt("Masukkan angka awal:"));
+let akhir = parseInt(prompt("Masukkan angka akhir:"));
+let jumlah = 0;
+let i = awal;
+
+do {
+    if(i % 2 != 0){
+        jumlah = jumlah + i;
+    }
+    i++;
+} while(i <= akhir);
+
+alert("Jumlah bilangan ganjil = " + jumlah);
+</script>
+</body>
+</html> -->
+
+<!--// Nomor 3 - Menghitung rata-rata (for)
+<html>
+<body>
+<script>
+let n = parseInt(prompt("Masukkan banyak bilangan:"));
+let jumlah = 0;
+
+for(let i = 1; i <= n; i++){
+    let angka = parseFloat(prompt("Masukkan bilangan ke-" + i + ":"));
+    jumlah = jumlah + angka;
+}
+
+let rataRata = jumlah / n;
+alert("Rata-rata = " + rataRata);
+</script>
+</body>
+</html>-->
+
+<!-- // Nomor 3 - Menghitung rata-rata (while)
+<html>
+<body>
+<script>
+let n = parseInt(prompt("Masukkan banyak bilangan:"));
+let jumlah = 0;
+let i = 1;
+
+while(i <= n){
+    let angka = parseFloat(prompt("Masukkan bilangan ke-" + i + ":"));
+    jumlah = jumlah + angka;
+    i++;
+}
+
+let rataRata = jumlah / n;
+alert("Rata-rata = " + rataRata);
+</script>
+</body>
+</html> -->
+
+<!-- // Nomor 3 - Menghitung rata-rata (do while)
+<html>
+<body>
+<script>
+let n = parseInt(prompt("Masukkan banyak bilangan:"));
+let jumlah = 0;
+let i = 1;
+
+do {
+    let angka = parseFloat(prompt("Masukkan bilangan ke-" + i + ":"));
+    jumlah = jumlah + angka;
+    i++;
+} while(i <= n);
+
+let rataRata = jumlah / n;
+alert("Rata-rata = " + rataRata);
+</script>
+</body>
+</html> -->
+
+<!-- // Nomor 4 - Menu menghitung luas (for)
+<html>
+<body>
+<script>
+let pilihan = 0;
+
+for(; pilihan != 3;){
+    pilihan = parseInt(prompt(
+        "MENU MENGHITUNG LUAS\n" +
+        "1. Luas Segitiga\n" +
+        "2. Luas Persegi Panjang\n" +
+        "3. Keluar\n" +
+        "Masukkan pilihan:"
+    ));
+
+    if(pilihan == 1){
+        let alas = parseFloat(prompt("Masukkan alas:"));
+        let tinggi = parseFloat(prompt("Masukkan tinggi:"));
+        alert("Luas segitiga = " + (alas * tinggi / 2));
+    }
+    else if(pilihan == 2){
+        let panjang = parseFloat(prompt("Masukkan panjang:"));
+        let lebar = parseFloat(prompt("Masukkan lebar:"));
+        alert("Luas persegi panjang = " + (panjang * lebar));
+    }
+    else if(pilihan == 3){
+        alert("Program selesai");
+    }
+    else{
+        alert("Pilihan tidak tersedia!");
+    }
+}
+</script>
+</body>
+</html> -->
+
+<!-- // Nomor 4 - Menu menghitung luas (while)
+<html>
+<body>
+<script>
+let pilihan = 0;
+
+while(pilihan != 3){
+    pilihan = parseInt(prompt(
+        "MENU MENGHITUNG LUAS\n" +
+        "1. Luas Segitiga\n" +
+        "2. Luas Persegi Panjang\n" +
+        "3. Keluar\n" +
+        "Masukkan pilihan:"
+    ));
+
+    if(pilihan == 1){
+        let alas = parseFloat(prompt("Masukkan alas:"));
+        let tinggi = parseFloat(prompt("Masukkan tinggi:"));
+        alert("Luas segitiga = " + (alas * tinggi / 2));
+    }
+    else if(pilihan == 2){
+        let panjang = parseFloat(prompt("Masukkan panjang:"));
+        let lebar = parseFloat(prompt("Masukkan lebar:"));
+        alert("Luas persegi panjang = " + (panjang * lebar));
+    }
+    else if(pilihan == 3){
+        alert("Program selesai");
+    }
+    else{
+        alert("Pilihan tidak tersedia!");
+    }
+}
+</script>
+</body>
+</html> -->
+
+<!-- // Nomor 4 - Menu menghitung luas (do while)
+<html>
+<body>
+<script>
+let pilihan;
+
+do {
+    pilihan = parseInt(prompt(
+        "MENU MENGHITUNG LUAS\n" +
+        "1. Luas Segitiga\n" +
+        "2. Luas Persegi Panjang\n" +
+        "3. Keluar\n" +
+        "Masukkan pilihan:"
+    ));
+
+    if(pilihan == 1){
+        let alas = parseFloat(prompt("Masukkan alas:"));
+        let tinggi = parseFloat(prompt("Masukkan tinggi:"));
+        alert("Luas segitiga = " + (alas * tinggi / 2));
+    }
+    else if(pilihan == 2){
+        let panjang = parseFloat(prompt("Masukkan panjang:"));
+        let lebar = parseFloat(prompt("Masukkan lebar:"));
+        alert("Luas persegi panjang = " + (panjang * lebar));
+    }
+    else if(pilihan == 3){
+        alert("Program selesai");
+    }
+    else{
+        alert("Pilihan tidak tersedia!");
+    }
+
+} while(pilihan != 3);
+</script>
+</body>
+</html> -->
+
+<!-- // Nomor 1 - Menghitung faktorial
+<html>
+<body>
+<script>
+let n = parseInt(prompt("Masukkan angka:"));
+let hasil = 1;
+
+for(let i = 1; i <= n; i++){
+    hasil = hasil * i;
+}
+
+alert("Faktorial dari " + n + " = " + hasil);
+</script>
+</body>
+</html> -->
+
+<!-- // Nomor 2 - Menampilkan proses faktorial
+<html>
+<body>
+<script>
+let n = parseInt(prompt("Masukkan angka:"));
+let hasil = 1;
+let proses = "";
+
+for(let i = n; i >= 1; i--){
+    hasil = hasil * i;
+    proses = proses + i;
+
+    if(i > 1){
+        proses = proses + " x ";
+    }
+}
+
+alert(proses + " = " + hasil);
+</script>
+</body>
+</html> -->
+
+<!-- // Nomor 3 - Deret Fibonacci
+<html>
+<body>
+<script>
+let n = parseInt(prompt("Masukkan jumlah deret:"));
+let a = 0;
+let b = 1;
+let hasil = "";
+
+for(let i = 1; i <= n; i++){
+    hasil = hasil + a + " ";
+    let c = a + b;
+    a = b;
+    b = c;
+}
+
+alert("Deret Fibonacci: " + hasil);
+</script>
+</body>
+</html> -->
+
+<!--// Nomor 4 - Mencari FPB
+<html>
+<body>
+<script>
+let a = parseInt(prompt("Masukkan angka pertama:"));
+let b = parseInt(prompt("Masukkan angka kedua:"));
+let fpb = 1;
+
+for(let i = 1; i <= a && i <= b; i++){
+    if(a % i == 0 && b % i == 0){
+        fpb = i;
+    }
+}
+
+alert("FPB = " + fpb);
+</script>
+</body>
+</html> -->
+
+<!-- // Nomor 5 - Pemilihan ketua kelas
+<html>
+<body>
+<script>
+let calon1 = 0;
+let calon2 = 0;
+let calon3 = 0;
+
+let n = parseInt(prompt("Masukkan jumlah pemilih:"));
+
+for(let i = 1; i <= n; i++){
+    let pilihan = parseInt(prompt(
+        "Pemilih ke-" + i +
+        "\n1. Calon 1" +
+        "\n2. Calon 2" +
+        "\n3. Calon 3" +
+        "\nPilih calon:"
+    ));
+
+    if(pilihan == 1){
+        calon1++;
+    }
+    else if(pilihan == 2){
+        calon2++;
+    }
+    else if(pilihan == 3){
+        calon3++;
+    }
+    else{
+        alert("Pilihan tidak tersedia!");
+    }
+}
+
+alert(
+    "Hasil Pemilihan:\n" +
+    "Calon 1: " + calon1 + " suara\n" +
+    "Calon 2: " + calon2 + " suara\n" +
+    "Calon 3: " + calon3 + " suara"
+);
+</script>
+</body>
+</html> -->
+
+<!-- // Nomer 6 - Pola 1
+<html>
+<body>
+<script>
+let n = parseInt(prompt("Masukkan nilai n:"));
+
+for(let i = 1; i <= n; i++){
+    let pola = "";
+
+    for(let j = 1; j <= i; j++){
+        pola = pola + "*";
+    }
+
+    console.log(pola);
+}
+</script>
+</body>
+</html> -->
+
+<!-- // Nomer 6 - Pola 2
+<html>
+<body>
+<script>
+let n = parseInt(prompt("Masukkan nilai n:"));
+
+for(let i = 1; i <= n; i++){
+    let pola = "";
+
+    for(let j = 1; j < i; j++){
+        pola = pola + "0";
+    }
+
+    pola = pola + "*";
+    console.log(pola);
+}
+</script>
+</body>
+</html> -->
+
+<!-- // Nomer 6 - Pola 2
+<html>
+<body>
+<script>
+let n = parseInt(prompt("Masukkan nilai n ganjil:"));
+
+for(let i = 1; i <= n; i++){
+    let pola = "";
+
+    for(let j = 1; j <= n; j++){
+        if(j == i || j == n - i + 1){
+            pola = pola + "*";
+        } else {
+            pola = pola + "0";
+        }
+    }
+
+    console.log(pola);
+}
+</script>
+</body>
+</html> -->
+
+<!-- // Nomer 6 - Pola 4
+<html>
+<body>
+<script>
+let n = parseInt(prompt("Masukkan nilai n minimal 3:"));
+
+for(let i = 1; i <= n; i++){
+    let pola = "";
+
+    for(let j = 1; j <= 2 * n - 1 - i; j++){
+        pola = pola + "0";
+    }
+
+    for(let j = 1; j <= 2 * i - 1; j++){
+        pola = pola + "*";
+    }
+
+    console.log(pola);
+}
+</script>
+</body>
+</html> -->

@@ -1,0 +1,380 @@
+<!--Tugas praktikum oop 1
+<html>
+<head>
+  <title>Person</title>
+</head>
+<body>
+  <h2>Program OOP JavaScript</h2>
+  <button onclick="tampilkan()">Tampilkan Detail Person</button>
+  <p id="hasil"></p>
+
+  <script>
+    class Person {
+      constructor(firstName, lastName, age) {
+        this.firstName = firstName;
+        this.lastName = lastName;
+        this.age = age;
+      }
+
+      showDetails() {
+        return this.firstName + " " + this.lastName + ", Umur: " + this.age + " tahun";
+      }
+    }
+
+    function tampilkan() {
+      const p1 = new Person("Budi", "Santoso", 20);
+      const p2 = new Person("Siti", "Aisyah", 21);
+
+      document.getElementById("hasil").innerHTML =
+        p1.showDetails() + "<br>" + p2.showDetails();
+    }
+  </script>
+</body>
+</html> -->
+
+<!--Tugas praktikum oop 2
+<html>
+<head>
+  <title>Persegi Panjang</title>
+</head>
+<body>
+  <h2>Program OOP JavaScript</h2>
+  <button onclick="tampilkan()">Hitung Persegi Panjang</button>
+  <p id="hasil"></p>
+
+  <script>
+    class PersegiPanjang {
+      constructor(panjang, lebar) {
+        this.panjang = panjang;
+        this.lebar = lebar;
+      }
+
+      luas() {
+        return this.panjang * this.lebar;
+      }
+
+      keliling() {
+        return 2 * (this.panjang + this.lebar);
+      }
+    }
+
+    function tampilkan() {
+      const pp = new PersegiPanjang(10, 5);
+
+      document.getElementById("hasil").innerHTML =
+        "Luas: " + pp.luas() + "<br>Keliling: " + pp.keliling();
+    }
+  </script>
+</body>
+</html> -->
+
+<!--Tugas praktikum oop 3
+<html>
+<head>
+  <title>Mahasiswa</title>
+</head>
+<body>
+  <h2>Program OOP JavaScript</h2>
+  <button onclick="tampilkan()">Tampilkan Data Mahasiswa</button>
+  <p id="hasil"></p>
+
+  <script>
+    class Mahasiswa {
+      constructor(nama, nim, jurusan) {
+        this.nama = nama;
+        this.nim = nim;
+        this.jurusan = jurusan;
+      }
+
+      tampilkanData() {
+        return "NIM: " + this.nim + " | Nama: " + this.nama + " | Jurusan: " + this.jurusan;
+      }
+    }
+
+    function tampilkan() {
+      const m1 = new Mahasiswa("Andi", "12345", "Informatika");
+      const m2 = new Mahasiswa("Rina", "67890", "Sistem Informasi");
+
+      document.getElementById("hasil").innerHTML =
+        m1.tampilkanData() + "<br>" + m2.tampilkanData();
+    }
+  </script>
+</body>
+</html> -->
+
+<!--Tugas praktikum oop 4
+<html>
+<head>
+  <title>Lingkaran</title>
+</head>
+<body>
+  <h2>Program OOP JavaScript</h2>
+  <button onclick="tampilkan()">Hitung Lingkaran</button>
+  <p id="hasil"></p>
+
+  <script>
+    class Lingkaran {
+      constructor(jariJari) {
+        this.jariJari = jariJari;
+      }
+
+      luas() {
+        return Math.PI * this.jariJari * this.jariJari;
+      }
+
+      keliling() {
+        return 2 * Math.PI * this.jariJari;
+      }
+    }
+
+    function tampilkan() {
+      const l1 = new Lingkaran(7);
+
+      document.getElementById("hasil").innerHTML =
+        "Luas: " + l1.luas().toFixed(2) + "<br>Keliling: " + l1.keliling().toFixed(2);
+    }
+  </script>
+</body>
+</html>-->
+
+<!--Tugas praktikum oop 5
+<html>
+<head>
+  <title>Mobil</title>
+</head>
+<body>
+  <h2>Program OOP JavaScript</h2>
+  <button onclick="tampilkan()">Tampilkan Info Mobil</button>
+  <p id="hasil"></p>
+
+  <script>
+    class Mobil {
+      constructor(merek, tahun, warna) {
+        this.merek = merek;
+        this.tahun = tahun;
+        this.warna = warna;
+      }
+
+      infoMobil() {
+        return "Mobil " + this.merek + " (" + this.tahun + ") warna " + this.warna;
+      }
+    }
+
+    function tampilkan() {
+      const mb1 = new Mobil("Toyota", 2022, "Putih");
+      const mb2 = new Mobil("Honda", 2023, "Hitam");
+
+      document.getElementById("hasil").innerHTML =
+        mb1.infoMobil() + "<br>" + mb2.infoMobil();
+    }
+  </script>
+</body>
+</html> -->
+
+<!--Tugas rumah oop 1
+<html>
+<head>
+  <title>Rekening Bank</title>
+</head>
+<body>
+  <h2>Program OOP JavaScript</h2>
+  <button onclick="tampilkan()">Proses Rekening Bank</button>
+  <p id="hasil"></p>
+
+  <script>
+    class rekeningBank {
+      constructor(nomorRekening, saldo) {
+        this.nomorRekening = nomorRekening;
+        this.saldo = saldo;
+      }
+
+      setorUang(jumlah) {
+        this.saldo += jumlah;
+        return "No. Rek " + this.nomorRekening + " setor Rp" + jumlah + " | Saldo: Rp" + this.saldo;
+      }
+
+      tarikUang(jumlah) {
+        this.saldo -= jumlah;
+        return "No. Rek " + this.nomorRekening + " tarik Rp" + jumlah + " | Saldo: Rp" + this.saldo;
+      }
+    }
+
+    function tampilkan() {
+      const r1 = new rekeningBank("001", 100000);
+      const r2 = new rekeningBank("002", 200000);
+      const r3 = new rekeningBank("003", 300000);
+
+      let output = "";
+      output += r1.setorUang(50000) + " -> " + r1.tarikUang(20000) + "<br>";
+      output += r2.setorUang(100000) + " -> " + r2.tarikUang(50000) + "<br>";
+      output += r3.setorUang(150000) + " -> " + r3.tarikUang(75000);
+
+      document.getElementById("hasil").innerHTML = output;
+    }
+  </script>
+</body>
+</html>-->
+
+<!--Tugas rumah oop 2
+<html>
+<head>
+  <title>Bank</title>
+</head>
+<body>
+  <h2>Program OOP JavaScript</h2>
+  <button onclick="tampilkan()">Tampilkan Kantor Cabang</button>
+  <p id="hasil"></p>
+
+  <script>
+    class Bank {
+      constructor(namaBank, kantorCabang = []) {
+        this.namaBank = namaBank;
+        this.kantorCabang = kantorCabang;
+      }
+
+      tambahCabang(cabang) {
+        this.kantorCabang.push(cabang);
+      }
+
+      hapusCabang(cabang) {
+        this.kantorCabang = this.kantorCabang.filter((item) => item !== cabang);
+      }
+
+      tampilkanCabang() {
+        return this.namaBank + " - Cabang: " + this.kantorCabang.join(", ");
+      }
+    }
+
+    function tampilkan() {
+      const b1 = new Bank("BCA", ["Jakarta", "Bandung"]);
+      b1.tambahCabang("Surabaya");
+      b1.hapusCabang("Bandung");
+
+      document.getElementById("hasil").innerHTML = b1.tampilkanCabang();
+    }
+  </script>
+</body>
+</html>-->
+
+<!--Tugas rumah oop 3
+<html>
+<head>
+  <title>Akun</title>
+</head>
+<body>
+  <h2>Program OOP JavaScript</h2>
+  <button onclick="tampilkan()">Tampilkan Info Akun</button>
+  <p id="hasil"></p>
+
+  <script>
+    class Akun {
+      constructor(username, email, password) {
+        this.username = username;
+        this.email = email;
+        this.password = password;
+      }
+
+      ubahPassword(passwordBaru) {
+        this.password = passwordBaru;
+      }
+
+      tampilkanInfo() {
+        return "Username: " + this.username + " | Email: " + this.email;
+      }
+    }
+
+    function tampilkan() {
+      const a1 = new Akun("user1", "user1@mail.com", "12345");
+      const a2 = new Akun("user2", "user2@mail.com", "abcde");
+
+      a1.ubahPassword("54321");
+
+      document.getElementById("hasil").innerHTML =
+        a1.tampilkanInfo() + "<br>" + a2.tampilkanInfo();
+    }
+  </script>
+</body>
+</html>-->
+
+<!--Tugas rumah oop 4
+<html>
+<head>
+  <title>Toko</title>
+</head>
+<body>
+  <h2>Program OOP JavaScript</h2>
+  <button onclick="tampilkan()">Tampilkan Produk Toko</button>
+  <p id="hasil"></p>
+
+  <script>
+    class Toko {
+      constructor(namaToko, daftarProduk = []) {
+        this.namaToko = namaToko;
+        this.daftarProduk = daftarProduk;
+      }
+
+      tambahProduk(produk) {
+        this.daftarProduk.push(produk);
+      }
+
+      hapusProduk(produk) {
+        this.daftarProduk = this.daftarProduk.filter((item) => item !== produk);
+      }
+
+      tampilkanProduk() {
+        return this.namaToko + " - Produk: " + this.daftarProduk.join(", ");
+      }
+    }
+
+    function tampilkan() {
+      const t1 = new Toko("Toko Berkah");
+      t1.tambahProduk("Buku");
+      t1.tambahProduk("Pulpen");
+      t1.tambahProduk("Penghapus");
+      t1.hapusProduk("Pulpen");
+
+      document.getElementById("hasil").innerHTML = t1.tampilkanProduk();
+    }
+  </script>
+</body>
+</html>-->
+
+<!--Tugas rumah oop 5
+<html>
+<head>
+  <title>Karyawan</title>
+</head>
+<body>
+  <h2>Program OOP JavaScript</h2>
+  <button onclick="tampilkan()">Tampilkan Data Karyawan</button>
+  <p id="hasil"></p>
+
+  <script>
+    class Karyawan {
+      constructor(nama, jabatan, gaji) {
+        this.nama = nama;
+        this.jabatan = jabatan;
+        this.gaji = gaji;
+      }
+
+      naikkanGaji(persen) {
+        this.gaji += this.gaji * (persen / 100);
+      }
+
+      tampilkanData() {
+        return "Nama: " + this.nama + " | Jabatan: " + this.jabatan + " | Gaji: Rp" + this.gaji;
+      }
+    }
+
+    function tampilkan() {
+      const k1 = new Karyawan("Rudi", "Staff", 5000000);
+      const k2 = new Karyawan("Dewi", "Admin", 4500000);
+
+      k1.naikkanGaji(10);
+
+      document.getElementById("hasil").innerHTML =
+        k1.tampilkanData() + "<br>" + k2.tampilkanData();
+    }
+  </script>
+</body>
+</html>-->

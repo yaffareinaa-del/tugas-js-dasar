@@ -1,0 +1,63 @@
+<!-- // tugas array nomer 1 
+<html>
+<body>
+<script>
+    function rataRata(arr){
+        let total = 0;
+        for(let i of arr) total += i;
+        return total / arr.length;
+    }
+
+    let arr = prompt("Masukkan angka:").split(",").map(Number);
+    alert("Rata-rata: " + rataRata(arr));
+</script>
+</body>
+</html> -->
+
+<!-- // tugas array nomer 2 
+<html>
+<body>
+<script>
+    function urutkan(arr){
+        return arr.sort((a,b) => a-b);
+    }
+
+    let arr = prompt("Masukkan angka:").split(",").map(Number);
+    alert("Hasil: " + urutkan(arr));
+</script>
+</body>
+</html> -->
+
+<!-- // tugas array nomer 3 
+<html>
+<body>
+<script>
+    function terbesar(arr){
+        return Math.max(...arr);
+    }
+
+    let arr = prompt("Masukkan angka:").split(",").map(Number);
+    alert("Angka terbesar: " + terbesar(arr));
+</script>
+</body>
+</html> -->
+
+<!-- // tugas array nomer 4 
+<html>
+<body>
+<script>
+    function fibonacci(n){
+        let arr = [0,1];
+
+        for(let i=2; i<n; i++){
+            arr[i] = arr[i-1] + arr[i-2];
+        }
+
+        return arr.slice(0,n);
+    }
+
+    let n = Number(prompt("Masukkan jumlah deret:"));
+    alert("Fibonacci: " + fibonacci(n));
+</script>
+</body>
+</html> -->

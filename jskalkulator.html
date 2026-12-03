@@ -1,0 +1,67 @@
+<!-- // tugas function nomer 1 
+<html>
+<body>
+<script>
+    function hitung(a, b, op){
+        if(op == "+") return a+b;
+        if(op == "-") return a-b;
+        if(op == "*") return a*b;
+        if(op == "/") return a/b;
+    }
+
+    let a = Number(prompt("Angka pertama:"));
+    let b = Number(prompt("Angka kedua:"));
+    let op = prompt("Operator (+, -, *, /):");
+
+    alert("Hasil: " + hitung(a, b, op));
+</script>
+</body>
+</html> -->
+
+<!-- // tugas function nomer 2 
+<html>
+<body>
+<script>
+    function luasSegitiga(a, t){
+        return a*t/2;
+    }
+
+    function kelilingLingkaran(r){
+        return 2*3.14*r;
+    }
+
+    function prima(n){
+        if(n < 2) return false;
+
+        for(let i=2; i<n; i++){
+            if(n%i == 0) return false;
+        }
+        return true;
+    }
+
+    let pilih;
+
+    do{
+        pilih = Number(prompt(
+            "MENU\n1. Luas Segitiga\n2. Keliling Lingkaran\n3. Bilangan Prima\n4. Exit"
+        ));
+
+        if(pilih == 1){
+            let a = Number(prompt("Masukkan alas:"));
+            let t = Number(prompt("Masukkan tinggi:"));
+            alert("Luas: " + luasSegitiga(a,t));
+        }
+        else if(pilih == 2){
+            let r = Number(prompt("Masukkan jari-jari:"));
+            alert("Keliling: " + kelilingLingkaran(r));
+        }
+        else if(pilih == 3){
+            let n = Number(prompt("Masukkan bilangan:"));
+            alert(prima(n) ? "Bilangan Prima" : "Bukan Bilangan Prima");
+        }
+    }while(pilih != 4);
+
+    alert("Program selesai");
+</script>
+</body>
+</html> -->
